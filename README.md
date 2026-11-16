@@ -27,3 +27,16 @@
 
 
 [![Powered by DartNode](https://dartnode.com/branding/DN-Open-Source-sm.png)](https://dartnode.com "Powered by DartNode - Free VPS for Open Source")
+
+
+## Copyright & Disclaimer / 版权与免责声明
+
+本项目源于个人字体审美和技术研究兴趣，属于非商业性质的字体实验项目。
+
+- Consolas 的相关权利归 Microsoft Corporation 及其权利人所有。
+- LXGW WenKai 采用 SIL Open Font License 1.1 授权。
+- Nerd Fonts 图标遵循各自原始授权协议。
+
+本项目不主张对原始字体拥有版权，也不授予任何超出原始字体许可证范围的使用、修改或分发权利。
+
+This is a personal, non-commercial font experimentation project. All rights to the original fonts belong to their respective copyright holders. This project does not grant any rights beyond those provided by the original font licenses.
